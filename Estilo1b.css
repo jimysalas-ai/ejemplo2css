@@ -1,0 +1,75 @@
+body{
+	background-color: red;
+}
+header{
+	width:1300px;
+	height:100px;
+	border: 2px dashed black;
+	margin: auto;
+	margin-top:25px;
+	
+}
+nav{
+	width:1300px;
+	height:100px;
+	border: 2px dashed black;
+    margin: auto;
+	margin-top:25px;
+}
+main{
+	width:1304px;
+	height: 804px;
+	margin:auto;
+	margin-top:25px;
+}
+aside{
+	width: 475px;
+	height:800px;
+	border: 2px dotted black;
+    margin-right: 25px;
+    float:left;
+}
+section{
+	width: 775px;
+	height: 800px;
+	border:2px dotted black;
+	float: left;
+}
+img{
+	width:200px;
+	height: 200px;
+	border-radius:100px;
+	transition: border-radius 3.0s ease ;
+	
+}
+img:hover
+{
+	border-radius:0px;
+	transform: ratate(270deg);
+
+}
+
+article{
+	width:700px;
+	height:200px;
+	border:5px dotted blue;
+	margin: auto;
+	margin-top: 25px;
+	transition: background-color 0.9s ease;
+	 transition: border-radius 5.3s ease;
+	
+}
+footer{
+	width:1300px;
+	height:100px;
+	border: 2px dashed black;
+	margin: auto;
+	margin-top:25px;
+}
+
+#A:hover{
+	background-color:pink;
+	border-radius: 25px;
+	
+}
+
